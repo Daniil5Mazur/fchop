@@ -1,0 +1,25 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #5fb95e, #3480f0, #cce701);
+    background-attachment: fixed;
+    color: white;
+    text-align: center;
+}
+
+header {
+    text-align: center;
+}
+
+header p {
+    display: inline-block;
+    text-align: left;
+    line-height: 1.8;
+}
+
+header img {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+}
